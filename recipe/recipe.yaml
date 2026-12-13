@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: universal-ctags
-  version: "6.2.20261206.0"
+  version: "6.2.20261213.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/universal-ctags/ctags/archive/p${{ version }}.tar.gz
-  sha256: ea4d15194c2e30eeb575f26ae059b0a0b880046ba68d6748b6bb9e9913689687
+  sha256: 07e129ebf113b0929a3cace7ed250df151e7d11b8e1511a7763024e2f4bae69e
 
 build:
   number: 0
